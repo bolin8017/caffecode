@@ -19,6 +19,9 @@
 
 ---
 
+> [!IMPORTANT]
+> **CaffeCode was shut down on 2026-11-30.** The hosted site, the daily push and the Telegram/LINE bots are no longer running, and this repository is archived (read-only). The code is kept for reference. The links above no longer lead to a working service.
+
 A daily LeetCode problem delivery platform with AI-generated C++ explanations in Traditional Chinese. Browse curated problem lists on the web, connect Telegram / LINE / Email, and receive a personalized problem every day at your preferred time.
 
 ## Features
